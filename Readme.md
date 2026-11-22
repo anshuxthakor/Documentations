@@ -28,7 +28,7 @@ Each topic focuses on:
 - Differences between similar concepts
 - Real-world use cases
 - Quick revision notes
-- Practice questions and activities
+- Practice questions and activities included
 
 The objective is not just to memorize syntax.
 
