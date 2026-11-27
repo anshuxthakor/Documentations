@@ -30,7 +30,7 @@ Each topic focuses on:
 - Quick revision notes
 - Practice questions and activities included
 
-The objective is not just to memorize syntax.
+The objective is not just to memorize syntax it's for understanding.
 
 > The best documentation explains why something works, not only how to write it.
 
