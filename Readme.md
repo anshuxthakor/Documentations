@@ -1,6 +1,6 @@
 # Documentations
 
-> A growing collection of documentation — written one page at a time.
+> A growing collection of documentation written one page at a time.
 
 This repository contains personal notes, explanations, and practical documentation created while learning and exploring software development.
 
