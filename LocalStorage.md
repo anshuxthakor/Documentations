@@ -367,6 +367,6 @@ Most developers use Local Storage like a junk drawer — `setItem` here, `getIte
 
 The ones who understand its rules build state that survives refreshes, syncs across tabs, and never crashes on a missing key.
 
-**Go be one of those.**
+**Go be one of those developers.**
 
 </div>
