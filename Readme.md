@@ -10,7 +10,7 @@ The goal is simple:
 - Explain complicated topics clearly
 - Keep useful references in one place
 - Build a personal knowledge base
-- Document the things worth remembering
+- Document the things worth remembering and revisiting
 
 ---
 
