@@ -27,7 +27,6 @@ Each topic focuses on:
 - Common mistakes and gotchas
 - Differences between similar concepts
 - Real-world use cases
-- Quick revision notes
 
 The objective is not just to memorize syntax it's for understanding and building systems.
 
