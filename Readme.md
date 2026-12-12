@@ -11,6 +11,7 @@ The goal is simple:
 - Keep useful references in one place
 - Build a personal knowledge base
 - Document the things worth remembering and revisiting
+- Snapshot Memories
 
 ---
 
