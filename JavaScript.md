@@ -231,8 +231,8 @@ function greet(greeting) {
 
 const user = { name: "Alex" };
 
-greet.call(user, "Hello");      // "Hello, Alex" — call with args
-greet.apply(user, ["Hello"]);   // "Hello, Alex" — apply with array
+greet.call(user, "Hello");      // "Hello, Alex" —> call with args
+greet.apply(user, ["Hello"]);   // "Hello, Alex" —> apply with array
 const bound = greet.bind(user); // returns new function with this locked
 bound("Hello");                  // "Hello, Alex"
 ```
