@@ -80,7 +80,7 @@ Here's something nobody teaches: the browser will silently repair your bad marku
 <div>World</div>
 ```
 
-HTML parsing is one of the most forgiving systems ever built. That's why "broken code still works." It was designed for a web where not everyone writing markup was a trained engineer — and that was intentional.
+HTML parsing is one of the most forgiving systems ever built. That's why "broken code still works." It was designed for a web where not everyone writing markup was a trained engineer — and that was intentionally done.
 
 ---
 
