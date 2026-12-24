@@ -52,7 +52,7 @@ JS code can't run on its own. It needs an **engine** — a program (mostly writt
 | **SpiderMonkey** | Firefox |
 | **JavaScriptCore** | Safari |
 
-Every time you run a JS file, the engine does this — in order:
+Every time you run a JS file, the engine does this —> in order:
 
 ```
 1. Tokenizing   →  "let x = 10;" becomes: [let] [x] [=] [10] [;]
