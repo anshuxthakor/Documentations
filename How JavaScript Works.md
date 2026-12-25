@@ -163,7 +163,7 @@ function loop() {
 loop(); // ❌ RangeError: Maximum call stack size exceeded
 ```
 
-Every recursive function must have a base case. Without one, it's not recursion — it's a countdown to a crash.
+Every recursive function must have a base case. Without one, it's not recursion —> it's a countdown to a crash.
 
 ---
 
