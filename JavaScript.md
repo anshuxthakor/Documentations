@@ -391,7 +391,7 @@ console.log(name); // "Alex"
 ### `let` and `const` are hoisted but not accessible — the Temporal Dead Zone
 
 ```js
-console.log(x); // ReferenceError: Cannot access 'x' before initialization
+console.log(x); // ReferenceError — Cannot access 'x' before initialization
 let x = 5;
 ```
 
